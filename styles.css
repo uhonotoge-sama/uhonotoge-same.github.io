@@ -1,0 +1,54 @@
+* {
+    font-family: sans-serif; /*sets all text to sans-serif font*/
+}
+
+main {
+    display: flex; /* flex display, extremely flexible! */
+    flex-direction: column;
+    /* ^makes <main> content stack from to to bottom, row makes it left to right */
+    align-items: center; /* centers contect vertically (top down */
+    justify-items: center; /* centers content horizontally (left right) */
+}
+
+body {
+    background-color: rgb(228, 228, 228);
+    color: rgb(223, 66, 66);
+}
+
+h1 {
+    font-size: 60px;
+    margin: 0;
+    margin-top: 40px;
+}
+
+h2 {
+    font-style: italic;
+    font-weight: 400;
+}
+
+h3 {
+    margin: 0;
+    font-style: bold;
+    margin-top: 10px;
+}
+
+h4 {
+    font-weight: 300;
+    font-size: medium;
+}
+
+h5 {
+    font-size: 15px
+    
+}
+
+
+a {
+    color: rgb(230, 72, 72);
+}
+
+img {
+    width: 500px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
